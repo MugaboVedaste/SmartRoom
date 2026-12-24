@@ -1,0 +1,62 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Length 1859 >>
+stream
+BT /F2 23 Tf 54 760 Td (Smart Room: Two Ways to Run It) Tj ET
+BT /F1 11 Tf 54 740 Td (Both options save to smart_room.db and use the Flask dashboard:) Tj ET
+BT /F2 11 Tf 54 718 Td (http://localhost:5003/) Tj ET
+BT /F1 11 Tf 54 698 Td (Start Flask in its own PowerShell window:) Tj ET
+BT /F3 10 Tf 54 678 Td (.\\.venv\\Scripts\\python.exe .\\app.py) Tj ET
+BT /F2 15 Tf 54 651 Td (1. Wi-Fi receiver) Tj ET
+BT /F1 10 Tf 54 631 Td (Connect the ESP32 and PC to the same Wi-Fi. Set PC_SERVER_URL in) Tj ET
+BT /F1 10 Tf 54 611 Td (the ESP32 sketch to the receiver address, ending in :5003/log.) Tj ET
+BT /F1 10 Tf 54 591 Td (Example: http://<PC-IP>:5003/log \(use the IP shown by Flask\).) Tj ET
+BT /F1 10 Tf 54 571 Td (Wi-Fi mode can send readings to Flask and Blynk. Blynk needs Wi-Fi) Tj ET
+BT /F1 10 Tf 54 551 Td (and an internet connection; keep Blynk.begin for this mode.) Tj ET
+BT /F2 15 Tf 54 524 Td (2. USB serial loader \(no Wi-Fi\)) Tj ET
+BT /F1 10 Tf 54 504 Td (Connect the ESP32 to USB. Close Arduino Serial Monitor/Plotter.) Tj ET
+BT /F1 10 Tf 54 484 Td (The sketch must use the timed Wi-Fi/Blynk startup described in) Tj ET
+BT /F1 10 Tf 54 464 Td (SERIAL_LOADER.md; Blynk.begin can block when Wi-Fi is unavailable.) Tj ET
+BT /F1 10 Tf 54 444 Td (Then run the loader. COM10 is the USB serial port detected here:) Tj ET
+BT /F3 10 Tf 54 424 Td (.\\.venv\\Scripts\\python.exe .\\serial_loader.py --port COM10) Tj ET
+BT /F1 10 Tf 54 404 Td (In USB mode, sensor readings continue over USB into the same DB.) Tj ET
+BT /F1 10 Tf 54 384 Td (Blynk is unavailable without Wi-Fi. Stop the loader with Ctrl+C.) Tj ET
+BT /F2 12 Tf 54 362 Td (Install dependencies once) Tj ET
+BT /F3 10 Tf 54 342 Td (.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt) Tj ET
+BT /F1 9 Tf 54 325 Td (Do not open the ESP32 COM port in two programs at the same time.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000000337 00000 n 
+0000000412 00000 n 
+0000000480 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2391
+%%EOF

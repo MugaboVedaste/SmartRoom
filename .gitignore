@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+smart_room.db
+*.db-journal
+*.db-shm
+*.db-wal
+arduino/SmartRoom/arduino_secrets.h
